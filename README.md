@@ -201,7 +201,8 @@ Apache 2.0.
 
 ## Requirements
 
-- Splunk Enterprise 9.4+ / 10.x (or Splunk Cloud) with Dashboard Studio.
+- Splunk Enterprise 10.4 or later (or Splunk Cloud) with Dashboard Studio. CI tests
+  10.4 and the newest 10.6; for an older Splunk, use the last release that supported it.
 - On Splunk **Enterprise** the Dashboard Studio custom-visualization framework is
   behind a feature flag. Enable it once (then restart Splunk Web):
 
